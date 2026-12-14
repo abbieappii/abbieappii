@@ -1,16 +1,22 @@
 ## Hi there 👋
 
 <!--
-**abbieappii/abbieappii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+(My Github is Under Construction)
+⠀⠀⠀⠀⠀⠀⠀⣠⡴⠶⣆⡀⠀⠀⠀⢀⣠⣤⣄⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⣰⠋⠀⠀⠈⣷⠀⠀⢰⠞⠀⠀⠙⢷⠀⠀
+⠀⠀⠀⠀⠀⢰⡟⠀⠀⠀⠀⠘⣧⢰⡟⠀⠀⠀⠀⢸⠄⠀
+⠀⠀⠀⠀⠀⢸⡇⠀⠀⠀⠀⠀⣿⢸⠃⠀⠀⠀⠀⢸⠀⠀
+⠀⠀⠀⠀⠀⠈⢷⡀⠀⠀⠀⠀⠿⢸⣇⡀⠀⠀⠀⠼⢀⠀
+⠀⠀⠀⠀⠀⠀⢐⠋⠀⠀⠀⠀⠀⠀⠈⠀⠀⠀⠰⠂⠉⠀
+⠀⠀⠀⢀⡴⠟⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⢤⠄
+⠀⠀⣠⡏⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢼⣆
+⠀⠀⢻⣤⣄⡀⠀⢀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣼
+⢠⠶⠾⡇⠀⢿⣀⠚⠃⠀⠀⠀⠀⠀⠀⠀⠶⠆⠀⠀⢠⡟
+⠸⢧⡄⠀⣀⣈⣙⠳⣦⠀⠀⣦⣤⡴⠀⠀⠀⠀⠀⢠⡾⠁
+⠀⠀⢻⡅⠯⣭⠽⢀⣿⣄⡀⠉⠉⣉⣀⣠⣤⢤⡞⠋⠀⠀
+⠀⠀⠀⠙⠓⠒⢲⣏⠀⠈⠛⠿⠟⠋⠉⢁⡴⣯⠿⠇⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠹⣟⡲⣦⣤⣤⣴⣶⡟⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠉⠛⠛⠉⠀⠀⠀
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Computer Science student at Rowan University (New Jersey, US), minoring in Japanese Language, with a semester abroad at Shibaura Institute of Technology (Tokyo, Japan). Passionate about cloud computing, data science, and backend software development. Currently serving as treasurer of Rowan's Japanese Culture Club and working as a Study Abroad Ambassador. Skilled in Python, SQL, HTML, JavaScript, data management and security, Microsoft, and CAD software.
 -->
